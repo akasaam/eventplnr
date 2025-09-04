@@ -12,19 +12,19 @@ interface CounterItem {
 
 const items = ref<CounterItem[]>([
   {
-    value: 40000,
-    suffix: "K",
-    caption: "People who have launched their websites",
-  },
-  {
-    value: 238,
+    value: 500,
     suffix: "",
-    caption: "Experienced professionals ready to assist",
+    caption: "Weddings planned with love and care",
   },
   {
-    value: 3000000,
-    suffix: "M",
-    caption: "Support through messages and live consultations",
+    value: 120,
+    suffix: "",
+    caption: "Venues partnered for unique celebrations",
+  },
+  {
+    value: 10000,
+    suffix: "",
+    caption: "Happy guests at our events",
   },
 ]);
 
@@ -76,19 +76,19 @@ function formatNumber(value: number, suffix: string) {
     <div class="container-lg">
       <v-row>
         <v-col cols="12" lg="4">
-          <SharedLeftSideDarkHeading number="01" title="Stats & facts" />
+          <SharedLeftSideDarkHeading number="01" title="Stats & Facts" />
         </v-col>
         <v-col cols="12" lg="8">
           <div class="d-flex flex-column ga-11">
             <SharedCommonHeading
               class="mw-md-575"
-              title="High quality web design solutions you can trust."
-              subtitle="When selecting a web design agency, it's essential to consider its reputation, experience, and the specific needs of your project."
+              title="Trusted Wedding Planning, Real Results"
+              subtitle="Trovve Events is proud to have created hundreds of unforgettable weddings, partnered with top venues, and brought joy to thousands of guests."
             />
 
             <div class="d-flex flex-sm-row flex-column ga-8">
               <div
-                class="d-flex flex-column ga-3 flex-grow-1 border-t "
+                class="d-flex flex-column ga-3 flex-grow-1 border-t"
                 v-for="(item, index) in items"
                 :key="index"
               >

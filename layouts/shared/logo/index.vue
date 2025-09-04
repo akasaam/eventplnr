@@ -14,6 +14,10 @@ const toggleTheme = () => {
 
 <template>
   <div>
-    <NuxtLink to="/" class="text-h2 font-weight-bold text-primary text-decoration-none">Trovve Events</NuxtLink>
+    <NuxtLink
+      to="/"
+      class="text-h2 font-weight-bold text-primary text-decoration-none"
+      >Trovve Events</NuxtLink
+    >
   </div>
 </template>

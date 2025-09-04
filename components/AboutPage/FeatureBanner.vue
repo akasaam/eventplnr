@@ -17,77 +17,39 @@ const items = [
   {
     title: "SaaS",
   },
-  {
-    title: "Motion & 3d modeling",
-  },
-  {
-    title: "Photography",
-  },
-  {
-    title: "Branding",
-  },
-  {
-    title: "Web development",
-  },
-  {
-    title: "Agency",
-  },
-  {
-    title: "Content creation",
-  },
-  {
-    title: "SaaS",
-  },
-  {
-    title: "Motion & 3d modeling",
-  },
-  {
-    title: "Photography",
-  },
-  {
-    title: "Branding",
-  },
-  {
-    title: "Web development",
-  },
-  {
-    title: "Agency",
-  },
-  {
-    title: "Content creation",
-  },
-  {
-    title: "SaaS",
-  },
-  {
-    title: "Motion & 3d modeling",
-  },
-  {
-    title: "Photography",
-  },
-  {
-    title: "Branding",
-  },
-  {
-    title: "Web development",
-  },
-  {
-    title: "Agency",
-  },
-  {
-    title: "Content creation",
-  },
-  {
-    title: "SaaS",
-  },
-  {
-    title: "Motion & 3d modeling",
-  },
-  {
-    title: "Photography",
-  },
+  { title: "Venue Selection" },
+  { title: "Event Design" },
+  { title: "Floral Arrangements" },
+  { title: "Vendor Coordination" },
+  { title: "Day-of Management" },
+  { title: "Destination Weddings" },
+  { title: "Catering & Cakes" },
+  { title: "Photography & Videography" },
+  { title: "Invitations & Stationery" },
+  { title: "Entertainment" },
+  { title: "Guest Management" },
+  { title: "Custom Decor" },
+  { title: "Luxury Experiences" },
+  { title: "Personalized Touches" },
+  { title: "Rehearsal Dinners" },
+  { title: "Bridal Styling" },
+  { title: "Groom Styling" },
+  { title: "Transportation" },
+  { title: "Honeymoon Planning" },
+  { title: "Anniversary Events" },
+  { title: "Engagement Parties" },
+  { title: "Proposal Planning" },
+  { title: "Family Celebrations" },
+  { title: "Cultural Traditions" },
+  { title: "Budget Planning" },
+  { title: "Timeline Creation" },
+  { title: "On-site Support" },
+  { title: "VIP Services" },
+  { title: "Memorable Moments" },
+  { title: "Stress-Free Planning" },
 ];
 </script>
+
 <template>
   <div class="lh-0">
     <img :src="Bg" class="w-100" />

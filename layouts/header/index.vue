@@ -22,8 +22,7 @@ const DARK = "DARK_THEME";
 const theme = useTheme();
 
 const toggleTheme = () => {
-  theme.global.name.value =
-    theme.global.name.value === LIGHT ? DARK : LIGHT;
+  theme.global.name.value = theme.global.name.value === LIGHT ? DARK : LIGHT;
 };
 
 // ✅ Sync dark class with Vuetify theme
@@ -58,7 +57,11 @@ onBeforeUnmount(() => {
   >
     <div class="container-lg">
       <div class="d-flex justify-space-between align-center">
-  <NuxtLink to="/" class="text-h2 font-weight-bold text-white text-decoration-none">Trovve Events</NuxtLink>
+        <NuxtLink
+          to="/"
+          class="text-h2 font-weight-bold text-white text-decoration-none"
+          >Trovve Events</NuxtLink
+        >
         <div class="d-flex ga-6">
           <div class="flex items-center gap-4">
             <v-btn
